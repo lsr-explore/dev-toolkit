@@ -1,0 +1,77 @@
+{
+  "categories": ["a11y", "data", "functionality"],
+  "aliases": {
+    "accessibility": "a11y",
+    "func": "functionality"
+  },
+  "severities": {
+    "P1": "A failure makes a core task or its accessible alternative unavailable.",
+    "P2": "A failure degrades navigation or the learning experience."
+  },
+  "expect": {
+    "whenSurfaceMatches": [
+      {
+        "pattern": "^apps/",
+        "categories": ["a11y"]
+      }
+    ]
+  },
+  "flows": [
+    {
+      "id": "platform.navigation",
+      "title": "Shared navigation, theme, and routing",
+      "severity": "P2",
+      "rationale": "Learning resources and demo controls must remain discoverable.",
+      "surfaces": ["apps/a11y-road", "apps/maple-valley-health-e2e"]
+    },
+    {
+      "id": "learning.playbook",
+      "title": "Accessibility Playbook and search",
+      "severity": "P2",
+      "rationale": "Learners need to locate and navigate accessibility guidance.",
+      "surfaces": ["apps/a11y-road", "apps/maple-valley-health-e2e"]
+    },
+    {
+      "id": "learning.criteria",
+      "title": "WCAG Criteria Map",
+      "severity": "P2",
+      "rationale": "Criteria and their clinic examples must remain searchable and linked.",
+      "surfaces": ["apps/a11y-road", "apps/maple-valley-health-e2e"]
+    },
+    {
+      "id": "learning.booking-challenge",
+      "title": "Booking challenge and palette",
+      "severity": "P2",
+      "rationale": "Learners need accurate contrast feedback and a reproducible comparison.",
+      "surfaces": ["apps/a11y-road", "apps/maple-valley-health-e2e"]
+    },
+    {
+      "id": "clinic.booking",
+      "title": "Maple Valley Health booking",
+      "severity": "P1",
+      "rationale": "Patients must be able to choose, edit, and confirm a visit.",
+      "surfaces": ["apps/a11y-road", "apps/maple-valley-health-e2e"]
+    },
+    {
+      "id": "clinic.examples",
+      "title": "Clinic accessibility examples and learning controls",
+      "severity": "P1",
+      "rationale": "Examples must reliably expose each barrier and its corrected behavior.",
+      "surfaces": ["apps/a11y-road", "apps/maple-valley-health-e2e", "libs/a11y-kit"]
+    },
+    {
+      "id": "clinic.contact",
+      "title": "Contact form",
+      "severity": "P1",
+      "rationale": "The form must associate labels with controls and communicate errors.",
+      "surfaces": ["apps/a11y-road"]
+    },
+    {
+      "id": "clinic.results",
+      "title": "Test results and accessible data",
+      "severity": "P1",
+      "rationale": "Patients need equivalent ways to access their results.",
+      "surfaces": ["apps/a11y-road", "apps/maple-valley-health-e2e"]
+    }
+  ]
+}

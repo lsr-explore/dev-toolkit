@@ -31,6 +31,8 @@ Legend — **Deps:** `none` = language built-ins / stdlib only.
 | [branch-guard](scripts/branch-guard) | Local pre-commit + pre-push hooks that refuse commits/pushes to `main` | POSIX sh | git (Husky optional) | `.husky/` or `.githooks/` + `core.hooksPath` | You (or an AI session using your credentials) can bypass the remote ruleset, so only a local hook actually fires. Pairs with [secret-guard](scripts/secret-guard). |
 | [kill-port](scripts/kill-port) | Find and kill the process on a TCP port | POSIX sh | `lsof` + `kill` (macOS) | project / `bin` | A dev server is stuck on a port. Linux: use `fuser`/`ss`. |
 | [a11y-check](scripts/a11y-check) | One-command axe-core accessibility smoke check of a URL | sh | `npx @axe-core/cli` + Chrome/driver | project | Quick a11y pass on a small site with no test setup. *Graduate to* [playwright](scripts/playwright)/vitest-axe when you outgrow it. |
+| [contrast-report](scripts/contrast-report) | Check named design-token pairs in light and dark themes and generate reports | JS + TS | Node 24 | project (see path setup) | You want CI to enforce intended theme pairings and catch stale reports. |
+| [test-traceability](scripts/test-traceability) | Map user flows to Vitest and Playwright declarations | JS | Node 24; runners for `--run` | project (see path setup) | You want to see which tests cover a flow and track untagged tests. |
 | [playwright](scripts/playwright) | Minimal Playwright e2e + axe-core a11y example (points at google.com) | TS | `@playwright/test`, `@axe-core/playwright` (ships `package.json`) | project | Starting browser/e2e tests. Shows strict + severity-gated a11y assertions. |
 
 ## config/ — editor & tool settings
